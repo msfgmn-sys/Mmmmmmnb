@@ -1,0 +1,6 @@
+{
+  "name": "Egypt Microbus Life 2027",
+  "description": "محاكاة قيادة ميكروباص مرسيدس وحياة السائقين عبر 27 محافظة مصرية بتفاصيل واقعية كاملة",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

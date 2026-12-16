@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-arabic: "Cairo", "Tahoma", "Segoe UI", sans-serif;
+    --font-display: "Chakra Petch", "Cairo", sans-serif;
+    --font-mono: "JetBrains Mono", monospace;
+  }
+
+  * {
+    box-sizing: border-box;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #0b0e14;
+    color: #f4f1ea;
+    font-family: var(--font-arabic);
+  }
+}
+
+.font-display-num {
+  font-family: var(--font-display);
+  font-variant-numeric: tabular-nums;
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* 16:9 Landscape Viewport Frame */
+.landscape-stage {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  max-width: calc(100vh * 16 / 9);
+  max-height: calc(100vw * 9 / 16);
+  margin: auto;
+  overflow: hidden;
+  background: #0d1117;
+  box-shadow: 0 0 60px rgba(0, 0, 0, 0.85);
+}
+
+/* Custom thin scrollbars inside modals */
+.custom-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scroll::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.5);
+}
+
+.custom-scroll::-webkit-scrollbar-thumb {
+  background: rgba(217, 155, 38, 0.45);
+  border-radius: 3px;
+}
+
+/* Portrait orientation advisory overlay on very narrow mobile portrait screens */
+.portrait-warning {
+  display: none;
+}
+
+@media (max-width: 680px) and (orientation: portrait) {
+  .portrait-warning {
+    display: flex;
+  }
+}
